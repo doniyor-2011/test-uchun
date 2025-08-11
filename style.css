@@ -1,0 +1,138 @@
+body {
+  background-color: #3b4664;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.calculator {
+  width: 575px;
+  height: 632px;
+  background-color: #3b4664;
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+
+
+.logo {
+  margin: 0;
+}
+
+.theme-switcher {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.switcher-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.numbers {
+  display: flex;
+  justify-content: space-between;
+  width: 60px;
+  font-size: 0.8rem;
+}
+
+.toggle-track {
+  width: 60px;
+  height: 20px;
+  background-color: #1e1e2f;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+}
+
+.toggle-circle {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background-color: red;
+  border-radius: 50%;
+  transition: left 0.3s ease;
+}
+
+/* Display */
+.display {
+  background-color: #181f32;
+  padding: 20px;
+  font-size: 2rem;
+  text-align: right;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  flex-grow: 1;
+}
+
+/* Buttons style */
+button {
+  padding: 15px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #eae3dc;
+  color: #000;
+  cursor: pointer;
+  box-shadow: 0 4px #b4a597;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #fff;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px #aaa;
+}
+
+button.del {
+  background-color: #647299;
+  color: white;
+  box-shadow: 0 4px #424d6e;
+}
+
+button.reset {
+  grid-column: span 2;
+  background-color: #647299;
+  color: white;
+  box-shadow: 0 4px #424d6e;
+}
+
+button.equal {
+  grid-column: span 2;
+  background-color: #d13f30;
+  color: white;
+  box-shadow: 0 4px #942c21;
+}
+
+button.equal:hover {
+  background-color: #f14b3d;
+}
